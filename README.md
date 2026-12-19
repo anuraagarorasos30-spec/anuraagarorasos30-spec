@@ -7,9 +7,6 @@ First-year B.Tech Computer Science student at **SRM University**, looking for a 
 - **Tools:** Git, AWS Builder, Claude, Canva
 - **Also into:** cybersecurity basics, digital hygiene, video editing and graphic design
 
-## What I'm building
-- **[Content Planner](https://github.com/<your-username>/content-planner)**: a command-line tool in C to plan social media posts and track follower growth. Next I want to move its storage to MySQL.
-
 ## Beyond code
 I manage the Instagram account of **CyberWithShruti**, a cybersecurity education brand: planning content, creating reels and scheduling posts. The account has grown to 10K followers.
 
